@@ -45,7 +45,11 @@ st.title("🌱 Plant Disease Detection System")
 st.write("Upload a leaf image and choose a model to predict the disease.")
 
 # Model selection
-model_choice = st.radio("Select Model", ("ResNet50 -> Accuracy: 0.99", "MobileNetV2 -> Accuracy: 0.97"))
+model_choice = st.radio(
+    "Select Model",
+    ("ResNet50", "MobileNetV2"),
+    format_func=lambda name: {"ResNet50": "ResNet50 -> Accuracy: 0.99", "MobileNetV2": "MobileNetV2 -> Accuracy: 0.97"}[name],
+)
 
 uploaded_file = st.file_uploader("Upload Leaf Image", type=["jpg", "jpeg", "png"])
 
