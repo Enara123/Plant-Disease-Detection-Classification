@@ -1,7 +1,21 @@
 # 🌱 Plant Disease Detection System
 
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
+[![Live demo](https://img.shields.io/badge/Live%20demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://plant-disease-detection-classification-kxhhccldyzgfq4yunnqcsv.streamlit.app/)
+
+**[Try the live app](https://plant-disease-detection-classification-kxhhccldyzgfq4yunnqcsv.streamlit.app/)**
+
 This project is a **deep learning-based system** for detecting plant diseases from leaf images.  
 It uses **transfer learning** with pre-trained CNN models to classify apple, potato, and tomato leaves as **healthy** or **diseased**.
+
+---
+
+## 👩‍💻 My Role
+
+I built this project on my own: selecting and preparing the dataset, training and evaluating both models with transfer learning, comparing their results, and building and deploying the Streamlit app.
 
 ---
 
@@ -102,17 +116,22 @@ For this project, **9 classes** were selected:
 - MobileNetV2 Confusion Matrix
   ![Confusion Matrix - MobileNetV2](results/moblienet_confusion_matrix.png)
 
-🔗 **Deployed App**: [Plant Disease Detection (Streamlit)](https://plant-disease-detection-classification-kxhhccldyzgfq4yunnqcsv.streamlit.app/)
+---
+
+## ⚠️ Limitations
+
+- The dataset's photos are clean, single-leaf images taken in controlled conditions. The 97 to 99% test accuracy reflects that setting. Photos taken in the field, with mixed backgrounds, lighting and several leaves, would likely score noticeably lower.
+- The models only know the 9 classes above. A leaf from another plant or disease will still be assigned one of these classes; the app flags low-confidence predictions as "unsure".
 
 ---
 
 ## 🛠️ Installation
 
-Clone the repository and install dependencies:
+The trained models are stored with [Git LFS](https://git-lfs.com), so install it before cloning. Then clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/plant-disease-detection.git
-cd plant-disease-detection
+git clone https://github.com/Enara123/Plant-Disease-Detection-Classification.git
+cd Plant-Disease-Detection-Classification
 pip install -r requirements.txt
 ```
 
